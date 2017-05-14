@@ -1,4 +1,6 @@
+# Start mpd
 
+    systemctl --user enable --now mpd
 
 # Run ncmpcpp to control remote mpd server
 
