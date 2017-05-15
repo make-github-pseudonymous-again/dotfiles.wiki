@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+Welcome to the dotfiles wiki! The page listing is in the sidebar.
