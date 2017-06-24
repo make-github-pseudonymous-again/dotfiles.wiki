@@ -11,7 +11,7 @@
     cd
     cd .mail
     notmuch new
-    gmi init aurelien.ooms@gmail.com
+    gmi [--noauth_local_webserver] init aurelien.ooms@gmail.com
     while ! gmi pull -f; do echo retry done
 
 
