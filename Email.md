@@ -11,7 +11,7 @@
     cd
     cd .mail
     notmuch new
-    gmit init aurelien.ooms@gmail.com
+    gmi init aurelien.ooms@gmail.com
     while ! gmi pull -f; do echo retry done
 
 
