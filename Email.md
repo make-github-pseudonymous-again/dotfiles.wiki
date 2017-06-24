@@ -9,7 +9,6 @@
 ## First sync
 
     cd
-    mkdir .mail
     cd .mail
     notmuch new
     gmit init aurelien.ooms@gmail.com
