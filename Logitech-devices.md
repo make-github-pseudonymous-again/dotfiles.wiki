@@ -1,0 +1,1 @@
+Install `solaar` from the `aur`.
