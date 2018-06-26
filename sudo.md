@@ -1,3 +1,5 @@
+    sudo visudo -f /etc/sudoers.d/nopasswd
+
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/leds/smc\:\:kbd_backlight/brightness
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/backlight/intel_backlight/brightness 
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/backlight/gmux_backlight/brightness 
