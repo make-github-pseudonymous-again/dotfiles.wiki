@@ -1,0 +1,1 @@
+Run `:installnative` in firefox.
