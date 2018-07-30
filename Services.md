@@ -1,1 +1,1 @@
-Enable the user services you need.
+Enable the user services you need. User services can be listed with `ss`.
