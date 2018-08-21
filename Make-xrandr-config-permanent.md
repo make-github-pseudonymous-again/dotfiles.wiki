@@ -2,7 +2,7 @@ Install `autorandr`
 
     pacman -S autorandr
 
-Apply config
+Apply config (for instance, by running [`laptop.office.duo`](https://github.com/aureooms/dotfiles/blob/master/.bin/laptop.office.duo))
 
     laptop.office.duo
 
