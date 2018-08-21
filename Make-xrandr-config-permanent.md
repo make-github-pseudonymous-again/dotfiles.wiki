@@ -13,6 +13,6 @@ Save current config
 Create a file `/etc/X11/xinit/xinitrc.d/10-autorandr.sh` with the following contents
 
     #!/bin/sh
-    [ -x /usr/bin/autorandr ] && /usr/bin/autorandr
+    [ -x /usr/bin/autorandr ] && /usr/bin/autorandr --change
 
 Logout/login.
