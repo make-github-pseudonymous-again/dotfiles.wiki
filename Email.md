@@ -5,6 +5,7 @@
     git clone gh:gauteh/gmailieer
     cd
     ln -s ~/.opt/gmailieer/gmi .bin/gmi
+    plug ~/.opt/gmailieer/gmi # for automated updates with up -a
 
 ## First sync
 
