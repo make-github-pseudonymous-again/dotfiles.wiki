@@ -1,5 +1,9 @@
 ### i3
 
+The table below is outdated. See [the `i3` config file](https://github.com/aureooms/dotfiles/blob/master/.config/i3/config).
+
+#### [OUTDATED] Table
+
 | Key Combination                 | Description                                                                                            |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | winkey + <kbd>p</kbd>                 | Opens a new terminal.                                                                             |
