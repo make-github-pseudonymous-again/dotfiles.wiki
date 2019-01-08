@@ -1,5 +1,17 @@
 Welcome to the dotfiles wiki! The page listing is in the sidebar.
 
-# Manually finishing the installation
+## Manually finishing the installation
 
-If something does not work right out of the box, check if the culprit is listed on the right.
+Apply the mandatory changes list below.
+After that, if something does not work right out of the box, check if the culprit is listed on the right.
+
+### Mandatory Changes
+
+  - [keyring](https://github.com/aureooms/dotfiles/wiki/keyring) 
+  - [sudo](https://github.com/aureooms/dotfiles/wiki/sudo)
+  - [firefox](https://github.com/aureooms/dotfiles/wiki/Firefox)
+
+### Strongly advised changes
+
+  - [Speed up AUR package updates](https://github.com/aureooms/dotfiles/wiki/Speed-up-AUR-package-updates)
+  - [pass](https://github.com/aureooms/dotfiles/wiki/pass): for autofill of passwords in firefox
