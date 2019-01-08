@@ -2,7 +2,7 @@
 
     systemctl --user enable --now homepage
 
-Point your browser to `http://localhost:7342/newtab.html`
+Point your browser to `http://localhost:7342/newtab.html` (synced by firefox sync feature).
 
 ## Tridactyl
 
