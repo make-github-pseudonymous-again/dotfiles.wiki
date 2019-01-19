@@ -1,5 +1,7 @@
     sudo visudo -f /etc/sudoers.d/nopasswd
 
+    Defaults    timestamp_timeout=1440
+
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/leds/smc\:\:kbd_backlight/brightness
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/backlight/intel_backlight/brightness 
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/backlight/gmux_backlight/brightness 
