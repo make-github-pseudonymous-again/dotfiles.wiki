@@ -28,3 +28,5 @@
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/iw dev w* scan
     
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/ip link set w* down
+
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/create_ap w*
