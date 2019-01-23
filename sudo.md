@@ -26,7 +26,10 @@
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/wifi-menu
     
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/iw dev w* scan
-    
+
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/ip link set e* up
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/ip link set e* down
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/ip link set w* up
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/ip link set w* down
 
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/create_ap w*
