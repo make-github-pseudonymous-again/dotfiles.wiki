@@ -1,11 +1,11 @@
-## Install [gmailieer](https://github.com/gauteh/gmailieer)
+## Install [lieer](https://github.com/gauteh/lieer)
 
     cd
     cd .opt
-    git clone gh:gauteh/gmailieer
+    git clone gh:gauteh/lieer
     cd
-    ln -s ~/.opt/gmailieer/gmi .bin/gmi
-    plug ~/.opt/gmailieer/gmi # for automated updates with up -a
+    ln -s ~/.opt/lieer/gmi .bin/gmi
+    plug ~/.opt/lieer/gmi # for automated updates with up -a
 
 ## First sync
 
