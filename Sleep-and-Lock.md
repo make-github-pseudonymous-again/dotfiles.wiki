@@ -3,35 +3,35 @@ Define the two following units:
 
 A unif for when the system goes to sleep.
 
-  # /etc/systemd/system/suspend@.service
-  [Unit]
-  Description=Suspend actions for user %I
-  Before=sleep.target
+    # /etc/systemd/system/suspend@.service
+    [Unit]
+    Description=Suspend actions for user %I
+    Before=sleep.target
 
-  [Service]
-  User=%i
-  Type=forking
-  Environment=DISPLAY=:0
-  ExecStart=/usr/bin/env sh /home/%i/.bin/on-suspend
-  ExecStartPost=/usr/bin/sleep 1
+    [Service]
+    User=%i
+    Type=forking
+    Environment=DISPLAY=:0
+    ExecStart=/usr/bin/env sh /home/%i/.bin/on-suspend
+    ExecStartPost=/usr/bin/sleep 1
 
-  [Install]
-  WantedBy=sleep.target
+    [Install]
+    WantedBy=sleep.target
 
 And a unit for when the system resumes from sleep.
 
-  # /etc/systemd/system/resume@.service
-  [Unit]
-  Description=Resume actions for user %I
-  After=suspend.target
+    # /etc/systemd/system/resume@.service
+    [Unit]
+    Description=Resume actions for user %I
+    After=suspend.target
 
-  [Service]
-  User=%i
-  Type=simple
-  ExecStart=/usr/bin/env sh /home/%i/.bin/on-resume
+    [Service]
+    User=%i
+    Type=simple
+    ExecStart=/usr/bin/env sh /home/%i/.bin/on-resume
 
-  [Install]
-  WantedBy=suspend.target
+    [Install]
+    WantedBy=suspend.target
 
 
 Enable `suspend@username` and `resume@username`.
