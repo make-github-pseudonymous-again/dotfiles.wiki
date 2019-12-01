@@ -14,5 +14,5 @@ After that, if something does not work right out of the box, check if the culpri
 ### Strongly advised changes
 
   - [Speed up AUR package updates](https://github.com/aureooms/dotfiles/wiki/Speed-up-AUR-package-updates)
-  - [PPI](https://github.com/aureooms/dotfiles/wiki/ppi): X DPI/PPI settings
+  - [PPI](https://github.com/aureooms/dotfiles/wiki/X-DPI---PPI-settings): X DPI/PPI settings
   - [pass](https://github.com/aureooms/dotfiles/wiki/pass): for autofill of passwords in firefox
