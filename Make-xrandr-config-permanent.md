@@ -2,7 +2,7 @@ Install `autorandr`
 
     pacman -S autorandr
 
-Apply config (for instance, by running [`laptop.office.duo`](https://github.com/aureooms/dotfiles/blob/master/.bin/laptop.office.duo))
+Apply config (for instance, by running [`screen.cast.external`](https://github.com/aureooms/dotfiles/blob/07c87559c18a5974e9a1d71ce77ea212bdcf6159/.bin/screen.cast.external))
 
     laptop.office.duo
 
