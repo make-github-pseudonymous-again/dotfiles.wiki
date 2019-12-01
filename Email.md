@@ -5,7 +5,7 @@
     git clone gh:gauteh/lieer
     cd
     ln -s ~/.opt/lieer/gmi .bin/gmi
-    plug ~/.opt/lieer/gmi # for automated updates with up -a
+    dotfiles plug ~/.opt/lieer/gmi # for automated updates with up -a
 
 ## First sync
 
