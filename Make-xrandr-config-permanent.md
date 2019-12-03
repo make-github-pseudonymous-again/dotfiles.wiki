@@ -15,4 +15,8 @@ Create a file `/etc/X11/xinit/xinitrc.d/10-autorandr.sh` with the following cont
     #!/bin/sh
     [ -x /usr/bin/autorandr ] && /usr/bin/autorandr --change
 
+Make it executable
+
+    chmod a+x /etc/X11/xinit/xinitrc.d/10-autorandr.sh
+
 Logout/login.
