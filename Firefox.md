@@ -11,3 +11,10 @@ Run `:installnative` in firefox.
 Run `:guiset gui none`.
 
 Restart firefox.
+
+## uBlock
+
+Distraction-free lists:
+
+  - [Stack Exchange](https://gist.github.com/aureooms/2c67b28ebec7fc66a0690b7862e8b700)
+  - [Youtube](...)
