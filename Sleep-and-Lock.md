@@ -1,7 +1,7 @@
 
 Define the two following units:
 
-A unif for when the system goes to sleep.
+A unit for when the system goes to sleep.
 
     # /etc/systemd/system/suspend@.service
     [Unit]
