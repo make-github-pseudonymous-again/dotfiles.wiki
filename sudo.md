@@ -10,6 +10,10 @@
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl start dhcpcd
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl stop dhcpcd
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl restart dhcpcd
+
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl start bluetooth
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl stop bluetooth
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl restart bluetooth
     
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl start netctl-auto@*
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/systemctl stop netctl-auto@*
