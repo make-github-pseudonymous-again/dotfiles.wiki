@@ -3,6 +3,8 @@
     Defaults    timestamp_timeout=1440
 
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/leds/smc\:\:kbd_backlight/brightness
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/leds/asus\:\:kbd_backlight/brightness
+    %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/leds/tpacpi\:\:kbd_backlight/brightness
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/backlight/intel_backlight/brightness 
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/backlight/gmux_backlight/brightness 
     %wheel ALL = (ALL) NOPASSWD: /usr/bin/tee /sys/class/drm/card0/device/power_dpm_state
