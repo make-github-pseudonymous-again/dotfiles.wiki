@@ -4,6 +4,14 @@
 
 Point your browser to `http://localhost:7342/newtab.html` (synced by firefox sync feature).
 
+### Prevent white flash
+
+Add the following line to `~/.mozilla/firefox/<user>/chrome/userChrome.css`
+
+    .browserContainer { background-color: #1c1c1c !important; }
+
+**TODO**: Same for devtools?
+
 ## Tridactyl
 
 Run `:installnative` in firefox.
