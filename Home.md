@@ -17,6 +17,7 @@ After that, if something does not work right out of the box, check if the culpri
 
 ### Strongly advised changes
 
+  - [Install plugins](https://github.com/aureooms/dotfiles/wiki/Plugins)
   - [Speed up AUR package updates](https://github.com/aureooms/dotfiles/wiki/Speed-up-AUR-package-updates)
   - [PPI](https://github.com/aureooms/dotfiles/wiki/X-DPI---PPI-settings): X DPI/PPI settings
   - [Lock screen when going to sleep](https://github.com/aureooms/dotfiles/wiki/Sleep-and-Lock)
