@@ -10,7 +10,9 @@ Add the following line to `~/.mozilla/firefox/<user>/chrome/userChrome.css`
 
     .browserContainer { background-color: #1c1c1c !important; }
 
-**TODO**: Same for devtools?
+and set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true` in `about:config`.
+
+**TODO**: Same for devtools? See also [this gist](https://gist.github.com/aureooms/24ff9dd4c9572788f5115f73082a3fd7).
 
 ## Tridactyl
 
