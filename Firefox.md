@@ -8,11 +8,26 @@ Point your browser to `http://localhost:7342/newtab.html` (synced by firefox syn
 
 Add the following line to `~/.mozilla/firefox/<user>/chrome/userChrome.css`
 
-    .browserContainer { background-color: #1c1c1c !important; }
+    @-moz-document url(chrome://browser/content/browser.xhtml)
+    {
 
-and set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true` in `about:config`.
+      #main-window,
+      browser[type="content-primary"],
+      browser[type="content"],
+      tabbrowser#content,
+      #content,
+      browser[type="content"] > html,
+      #tabbrowser-tabpanels,
+      .browserContainer
+      {
+         background: #1c1c1c !important;
+      }
 
-**TODO**: Same for devtools? See also [this gist](https://gist.github.com/aureooms/24ff9dd4c9572788f5115f73082a3fd7).
+    }
+
+AND **set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true` in `about:config`**.
+
+**TODO**: Same for devtools?
 
 ## Tridactyl
 
