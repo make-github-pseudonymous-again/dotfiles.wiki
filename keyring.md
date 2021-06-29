@@ -1,6 +1,6 @@
 ## Using `gnome-keyring` with PAM
 
-See [here](https://github.com/aureooms/blog/blob/master/content/post/2018-06-19-automatically-unlock-gnome-keyring-on-login-with-arch-linux.mmark) for setup.
+See [here](https://github.com/make-github-pseudonymous-again/blog/blob/master/content/post/2018-06-19-automatically-unlock-gnome-keyring-on-login-with-arch-linux.md) for setup.
 
 ### gnome keyring git password integration
 
