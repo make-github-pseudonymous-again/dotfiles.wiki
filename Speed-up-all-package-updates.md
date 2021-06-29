@@ -1,0 +1,6 @@
+```
+# /etc/pacman.conf
+...
+ParallelDownloads = 5
+...
+```
