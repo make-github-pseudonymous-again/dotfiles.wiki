@@ -41,5 +41,5 @@ Restart firefox.
 
 Distraction-free lists:
 
-  - [Stack Exchange](https://gist.github.com/aureooms/2c67b28ebec7fc66a0690b7862e8b700)
-  - [Youtube](...)
+  - [Stack Exchange](https://gist.github.com/make-github-pseudonymous-again/2c67b28ebec7fc66a0690b7862e8b700)
+  - [Youtube](https://gist.github.com/make-github-pseudonymous-again/e00fb6a2bbf831acc8a99cfec67864d5)
