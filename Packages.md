@@ -1,6 +1,6 @@
 ### Xorg, i3, and graphical applications
 
-    pkg-add https://gist.githubusercontent.com/make-github-pseudonymous-again/4cc7df3a19f9139ee3a7c68088d9cded/raw/c30b92ca1ed5fb8ddf3a04d8d86dad75d8585946/graphical.pkg
+    pkg-add https://gist.githubusercontent.com/make-github-pseudonymous-again/4cc7df3a19f9139ee3a7c68088d9cded/raw/2ef19c6e283f9b1fe7be1d941eff420b86ba9241/graphical.pkg
 
 ### LaTeX
 
